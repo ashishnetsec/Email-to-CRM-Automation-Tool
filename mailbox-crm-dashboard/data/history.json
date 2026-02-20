@@ -1,0 +1,58 @@
+[
+  {
+    "type": "created",
+    "email": "bob@tech-corp.com",
+    "name": "Bob",
+    "details": "New Contact Created",
+    "subject": "Inquiry #11",
+    "timestamp": "2025-11-26T13:57:54.153Z"
+  },
+  {
+    "type": "created",
+    "email": "charlie@startup.io",
+    "name": "Charlie",
+    "details": "New Contact Created",
+    "subject": "Inquiry #71",
+    "timestamp": "2025-11-26T13:57:44.144Z"
+  },
+  {
+    "type": "skipped_generic",
+    "email": "david@yahoo.com",
+    "name": "David",
+    "details": "Generic Domain",
+    "subject": "Inquiry #78",
+    "timestamp": "2025-11-26T13:57:34.139Z"
+  },
+  {
+    "type": "skipped_generic",
+    "email": "charlie@yahoo.com",
+    "name": "Charlie",
+    "details": "Generic Domain",
+    "subject": "Inquiry #64",
+    "timestamp": "2025-11-25T18:02:24.628Z"
+  },
+  {
+    "type": "created",
+    "email": "david@enterprise.net",
+    "name": "David",
+    "details": "New Contact Created",
+    "subject": "Inquiry #7",
+    "timestamp": "2025-11-25T18:02:14.629Z"
+  },
+  {
+    "type": "created",
+    "email": "charlie@enterprise.net",
+    "name": "Charlie",
+    "details": "New Contact Created",
+    "subject": "Inquiry #66",
+    "timestamp": "2025-11-25T18:02:04.622Z"
+  },
+  {
+    "type": "skipped_generic",
+    "email": "alice@gmail.com",
+    "name": "Alice",
+    "details": "Generic Domain",
+    "subject": "Inquiry #30",
+    "timestamp": "2025-11-25T18:01:54.618Z"
+  }
+]
